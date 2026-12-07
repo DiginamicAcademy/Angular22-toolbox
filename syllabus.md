@@ -1,10 +1,10 @@
-# Syllabus : Angular 22 — Toolbox
+# Syllabus du module Angular 22 : Toolbox
 
 ## 1. Fiche signalétique
 
 | Champ | Valeur |
 |---|---|
-| Intitulé | Angular 22 — Toolbox |
+| Intitulé | Angular 22 : Toolbox |
 | Titres RNCP visés | RNCP37873 : TP - Concepteur développeur d'applications (niveau 6, Ministère du Travail et des Solidarités) ; RNCP37674 : TP - Développeur web et web mobile (niveau 5, Ministère du Travail et des Solidarités) |
 | Blocs optionnels visés | Aucun |
 | Durée | 0,5 jour, soit 3 h 30 |
@@ -12,7 +12,7 @@
 | Mode de déroulement | Mixte : présentiel, distanciel ou combinaison des deux |
 | Encadrement | Formateur ou formatrice |
 | Support | 12 fiches notions et 1 mémo sur les commandes de la CLI Angular, en Markdown |
-| Version du cours | v1.3.2 |
+| Version du cours | v1.3.4 |
 | Mise à jour | 7 décembre 2026 |
 
 ## 2. Public visé
@@ -155,5 +155,5 @@ Pour aller plus loin :
 ## 11. Mise à jour
 
 - Dernière mise à jour du syllabus : 7 décembre 2026.
-- Version du cours : v1.3.2.
+- Version du cours : v1.3.4.
 - Référentiel RNCP consulté le 7 décembre 2026 : RNCP37873 (https://www.francecompetences.fr/recherche/rncp/37873/) et RNCP37674 (https://www.francecompetences.fr/recherche/rncp/37674/).
